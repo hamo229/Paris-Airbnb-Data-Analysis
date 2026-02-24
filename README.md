@@ -53,5 +53,5 @@ The dataset includes detailed information about Airbnb listings such as:
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/paris-airbnb-analysis.git
+git clone https://github.com/hamo229/paris-airbnb-analysis.git
 cd paris-airbnb-analysis
